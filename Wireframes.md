@@ -7,12 +7,12 @@
 # Homepage for User
 ![Screenshot 2023-01-24 at 20 12 14](https://user-images.githubusercontent.com/94939237/214458896-5bb853fb-534f-4233-b4b6-6b219bfbfcb6.png)
 - Alternate Navbar
-- Graph
+- Graph - Data would come from an external API, graph would be rendered via NPM package ApexCharts.
 - Lists component on right side
 
 
 # Stock Page
 ![Screenshot 2023-01-24 at 20 17 11](https://user-images.githubusercontent.com/94939237/214459100-8dbb46ac-4f82-4beb-b83c-c2ca37f5ba34.png)
-- Graph for specific stock
-- Buy/Sell options on left side
+- Graph for a specific stock - Data would come from an external API, graph would be rendered via NPM package ApexCharts. 
+- Buy/Sell options on right side
 
