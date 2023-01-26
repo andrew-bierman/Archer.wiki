@@ -6,7 +6,7 @@
 ### Watchlists
 * As a user, I want to create a watchlist so that I can keep track of the stocks that I am interested in. This would take place on the homepage for a signed-in user. 
 * As a user, I want to view my watchlists so that I can see which stocks I am keeping an eye on. This would take place on the homepage for a signed-in user.
-* As a user, I want to add or delete stocks from my watchlist so that I can keep it up-to-date. This would take place on the homepage, after selecting a list and adding/deleting stocks from that list. 
+* As a user, I want to add or delete stocks from my watchlist so that I can keep it up-to-date. This would take place on the individual stock page, after selecting a list and adding/deleting stocks from that list. 
 * As a user, I want to delete a watchlist so that I can remove it if I no longer need it. This would take place on the homepage for a signed-in user. 
 
 ### Portfolio
